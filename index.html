@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>DojoWeather</h1>
+        <ul>
+            <li onclick="report(this)">Burbank</li>
+            <li onclick="report(this)">Chicago</li>
+            <li onclick="report(this)">Dallas</li>
+        </ul>
+    </div>
+    <div class="citystrip">
+        <h2>San Jose</h2>
+        <p>show temperature in </p>
+        <select onchange="changeTemp()" name="weatherUnit">
+            <option value="C">C</option>
+            <option value="F">F</option>
+        </select>
+    </div>
+    <div class="days">
+        <div class="daysweather">
+            <h3>Today</h3>
+            <img src="./static/some_rain.png" alt="rain">
+            <p>some rain</p>
+            <div class="temperature">
+                <p class="max">24</p>
+                <p class="min">18</p>
+            </div>
+        </div>
+        <div class="daysweather">
+            <h3>Tomorrow</h3>
+            <img src="./static/some_sun.png" alt="sun">
+            <p>some sun</p>
+            <div class="temperature">
+                <p class="max">27</p>
+                <p class="min">19</p>
+            </div>
+        </div>
+        <div class="daysweather">
+            <h3>Friday</h3>
+            <img src="./static/some_clouds.png" alt="clouds">
+            <p>some clouds</p>
+            <div class="temperature">
+                <p class="max">21</p>
+                <p class="min">16</p>
+            </div>
+        </div>
+        <div class="daysweather">
+            <h3>Saturday</h3>
+            <img src="./static/some_sun.png" alt="sun">
+            <p>some sun</p>
+            <div class="temperature">
+                <p class="max">16</p>
+                <p class="min">21</p>
+            </div>
+        </div>
+    </div>
+    <div class="notice">
+        <img src="./static/cookie.png" alt="cookie">
+        <div>
+            <h4>Stop! Cookie time</h4>
+            <p>We use cookies (sadly not the edible ones)
+            to personalize content and ads , to provide social media features ant to analyse our traffic.
+            <a href="#">Read more...</a>
+            </p>
+        </div>
+        <button onclick="remove(this , '.notice')">I Accept</button>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20%;
+    background-color: rgb(159 197 248);
+    color: white;
+}
+
+li {
+    list-style: none;
+}
+
+.header ul {
+    display: flex;
+    gap: 20px;
+    font-size: 25px;
+}
+
+.citystrip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
+    margin: auto;
+    border-bottom: 3px solid black;
+    padding: 30px 0px;
+}
+
+.citystrip h2 {
+    width: 65%;
+    font-size: 30px;
+}
+
+ p {
+    font-size: 25px;
+}
+
+.citystrip select {
+    width: 40px;
+    height: 25px;
+    border: 3px solid black;
+    margin-left: 10px;
+}
+
+.daysweather {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px 30px;
+    background-color: rgb(238 238 238);
+    height: auto;
+    width: 150px;
+    gap: 20px;
+}
+
+.daysweather h3 {
+    font-size: 30px;
+}
+
+.daysweather img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.temperature {
+    display: flex;
+    gap: 30px;
+}
+
+.min {
+    color: rgb(43 120 228);
+    font-weight: 600;
+}
+
+.max {
+    color: rgb(207 42 39);
+    font-weight: 600;
+}
+
+.days {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-top:30px ;
+}
+
+.notice {
+    display: flex;
+    width: 55%;
+    padding: 20px 30px;
+    border: 3px solid black;
+    gap: 30px;
+    margin: auto;
+    align-items: center;
+    position: fixed;
+    bottom: 10px;
+    left: 20%;
+}
+
+.notice img {
+    width: 80px;
+    height: 80px;
+}
+
+.notice p {
+    font-size: 20px;
+}
+
+.notice h4 {
+    font-size: 25px;
+}
+
+.notice button {
+    width: 150px;
+    height: 30px;
+    background-color:rgb(159 197 248) ;
+    border: 3px solid black;
+    box-shadow: 5px 5px 10px black;
+    margin-left: 35px;
+}
